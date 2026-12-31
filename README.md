@@ -27,9 +27,6 @@
 
 ### My Apps
 
-<a href="https://github.com/Lavitratyagi/Event-Managment">
-  <img src="./assets/app-events.svg" width="100%" alt="Event Management: Events with live announcements and digital badges" />
-</a>
 <a href="https://github.com/Lavitratyagi/recyclick">
   <img src="./assets/app-recyclick.svg" width="100%" alt="Recyclick: E-waste pickup for users and vendors" />
 </a>
