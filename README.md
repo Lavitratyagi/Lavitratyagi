@@ -17,12 +17,10 @@
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- 🛠️ HARDWARE BUS & BESPOKE TECH MATRIX                                     -->
-<!-- ========================================================================= -->
+### App Library
 
 <p align="center">
-  <img src="./assets/tech-matrix.svg" width="100%" alt="Tech Matrix Hardware Bus" />
+  <img src="./assets/app-library.svg" width="100%" alt="Tech stack: Flutter, Dart, Godot, Python, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, TypeScript, Next.js, C++, C#, ESP32" />
 </p>
 
 <br/>

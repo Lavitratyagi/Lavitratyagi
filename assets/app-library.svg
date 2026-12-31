@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Tech stack: Flutter, Dart, Godot, Python, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, TypeScript, Next.js, C++ / C#, ESP32">
+<style>text{font-family:'JetBrains Mono', 'SFMono-Regular', Consolas, monospace}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1000" height="300" rx="20" fill="#070a12"/>
+<rect x="28" y="26" width="224" height="248" rx="26" fill="#0e1322" stroke="#1e293b" stroke-width="2"/>
+<text x="140" y="62" font-size="18" fill="#8b5cf6" font-weight="700" text-anchor="middle">Mobile</text>
+<rect x="46" y="80" width="188" height="38" rx="12" fill="#151c30"/><circle cx="68" cy="99" r="6" fill="#8b5cf6"/>
+<text x="86" y="105" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Flutter</text>
+<rect x="46" y="127" width="188" height="38" rx="12" fill="#151c30"/><circle cx="68" cy="146" r="6" fill="#8b5cf6"/>
+<text x="86" y="152" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Dart</text>
+<rect x="46" y="174" width="188" height="38" rx="12" fill="#151c30"/><circle cx="68" cy="193" r="6" fill="#8b5cf6"/>
+<text x="86" y="199" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Godot</text>
+<rect x="268" y="26" width="224" height="248" rx="26" fill="#0e1322" stroke="#1e293b" stroke-width="2"/>
+<text x="380" y="62" font-size="18" fill="#06b6d4" font-weight="700" text-anchor="middle">Backend</text>
+<rect x="286" y="80" width="188" height="38" rx="12" fill="#151c30"/><circle cx="308" cy="99" r="6" fill="#06b6d4"/>
+<text x="326" y="105" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Python</text>
+<rect x="286" y="127" width="188" height="38" rx="12" fill="#151c30"/><circle cx="308" cy="146" r="6" fill="#06b6d4"/>
+<text x="326" y="152" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">FastAPI</text>
+<rect x="286" y="174" width="188" height="38" rx="12" fill="#151c30"/><circle cx="308" cy="193" r="6" fill="#06b6d4"/>
+<text x="326" y="199" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Node.js</text>
+<rect x="508" y="26" width="224" height="248" rx="26" fill="#0e1322" stroke="#1e293b" stroke-width="2"/>
+<text x="620" y="62" font-size="18" fill="#ec4899" font-weight="700" text-anchor="middle">Data</text>
+<rect x="526" y="80" width="188" height="38" rx="12" fill="#151c30"/><circle cx="548" cy="99" r="6" fill="#ec4899"/>
+<text x="566" y="105" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">PostgreSQL</text>
+<rect x="526" y="127" width="188" height="38" rx="12" fill="#151c30"/><circle cx="548" cy="146" r="6" fill="#ec4899"/>
+<text x="566" y="152" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">MongoDB</text>
+<rect x="526" y="174" width="188" height="38" rx="12" fill="#151c30"/><circle cx="548" cy="193" r="6" fill="#ec4899"/>
+<text x="566" y="199" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Redis</text>
+<rect x="748" y="26" width="224" height="248" rx="26" fill="#0e1322" stroke="#1e293b" stroke-width="2"/>
+<text x="860" y="62" font-size="18" fill="#10b981" font-weight="700" text-anchor="middle">Web & more</text>
+<rect x="766" y="80" width="188" height="38" rx="12" fill="#151c30"/><circle cx="788" cy="99" r="6" fill="#10b981"/>
+<text x="806" y="105" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">TypeScript</text>
+<rect x="766" y="127" width="188" height="38" rx="12" fill="#151c30"/><circle cx="788" cy="146" r="6" fill="#10b981"/>
+<text x="806" y="152" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">Next.js</text>
+<rect x="766" y="174" width="188" height="38" rx="12" fill="#151c30"/><circle cx="788" cy="193" r="6" fill="#10b981"/>
+<text x="806" y="199" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">C++ / C#</text>
+<rect x="766" y="221" width="188" height="38" rx="12" fill="#151c30"/><circle cx="788" cy="240" r="6" fill="#10b981"/>
+<text x="806" y="246" font-size="17" fill="#f8fafc" font-weight="400" text-anchor="start">ESP32</text>
+</svg>
