@@ -1,17 +1,7 @@
 <div align="center">
 
-<!-- ========================================================================= -->
-<!-- 🌟 BESPOKE LASER-DRAWN VECTOR PORTRAIT & HOLOGRAPHIC HERO DOSSIER         -->
-<!-- ========================================================================= -->
 <p align="center">
-  <img src="./assets/hero-hologram.svg" width="100%" alt="Lavitra Tyagi Holographic Hero Dossier" />
-</p>
-
-<!-- Live JetBrains Mono Terminal Typing Stream -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=900&color=06B6D4&center=true&vCenter=true&multiline=false&width=720&lines=%E2%9A%A1+Architecting+Modern+Flutter+%26+Cross-Platform+Mobile+Apps;%F0%9F%9A%80+Engineering+Resilient+FastAPI+%26+Node.js+Backend+Microservices;%F0%9F%92%8E+Zero-Fluff.+Clean+Architecture.+Relentless+Execution;%F0%9F%94%A5+Turning+Visionary+Blueprints+Into+High-Performance+Code." alt="Typing Stream" />
-  </a>
+  <img src="./assets/phone-hero.svg" width="100%" alt="Lavitra Tyagi: I build mobile apps, backends and smart gadgets" />
 </p>
 
 <!-- Live Telemetry Status Pills -->
