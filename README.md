@@ -25,6 +25,26 @@
 
 <br/>
 
+### My Apps
+
+<a href="https://github.com/Lavitratyagi/Event-Managment">
+  <img src="./assets/app-events.svg" width="100%" alt="Event Management: Events with live announcements and digital badges" />
+</a>
+<a href="https://github.com/Lavitratyagi/recyclick">
+  <img src="./assets/app-recyclick.svg" width="100%" alt="Recyclick: E-waste pickup for users and vendors" />
+</a>
+<a href="https://github.com/Lavitratyagi/maranaut">
+  <img src="./assets/app-maranaut.svg" width="100%" alt="Maranaut: Voyage planning with live maps and alerts" />
+</a>
+<a href="https://github.com/Lavitratyagi/saathi">
+  <img src="./assets/app-saathi.svg" width="100%" alt="Saathi: Companion for large gatherings, with SOS" />
+</a>
+<a href="https://github.com/Lavitratyagi/mentalwellness">
+  <img src="./assets/app-wellness.svg" width="100%" alt="Mental Wellness: Self-check tests, goals and a chat companion" />
+</a>
+
+<br/>
+
 <!-- ========================================================================= -->
 <!-- 🏙️ 3D ISOMETRIC SKYLINE & CONTRIBUTION TELEMETRY                          -->
 <!-- ========================================================================= -->
