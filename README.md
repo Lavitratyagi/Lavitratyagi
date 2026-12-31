@@ -91,37 +91,13 @@
 
 <br/>
 
-<!-- ========================================================================= -->
-<!-- ⌘K TRANSMISSION DOCK & CONNECT HUB                                        -->
-<!-- ========================================================================= -->
+### Say Hi
 
 <p align="center">
-  <img src="./assets/command-hub.svg" width="100%" alt="Command Hub Dock" />
+  <a href="https://www.linkedin.com/in/lavitra-tyagi-ab376b296/"><img src="./assets/contact-linkedin.svg" width="30%" alt="LinkedIn"/></a>
+  <a href="mailto:lavitratyagi@gmail.com"><img src="./assets/contact-mail.svg" width="30%" alt="Email"/></a>
+  <a href="https://instagram.com/lavitra_tyagi"><img src="./assets/contact-instagram.svg" width="30%" alt="Instagram"/></a>
 </p>
-
-<div align="center">
-
-  <p><b>Initialize direct transmission or explore networks:</b></p>
-
-  <a href="https://www.linkedin.com/in/lavitra-tyagi-ab376b296/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:lavitratyagi@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/lavitra_tyagi" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/lavitratyagi" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub_Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-
-</div>
-
-<br/>
 
 <!-- Sleek Cyber Wave Divider Footer -->
 <div align="center">
