@@ -49,7 +49,7 @@
 <!-- 🏙️ 3D ISOMETRIC SKYLINE & CONTRIBUTION TELEMETRY                          -->
 <!-- ========================================================================= -->
 
-### 🏙️ &nbsp;3D Isometric Skyline &amp; Contribution Telemetry
+### Screen Time
 
 <div align="center">
 
